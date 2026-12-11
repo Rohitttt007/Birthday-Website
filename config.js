@@ -61,7 +61,7 @@ window.BDAY_CONFIG = {
 
   /* ---------- 6. Music ----------------------------------------------------- */
   music: {
-    src: "assets/audio/hbd.mp3",   // "" = no music at all
+    src: "assets/audio/imp.mp3",   // "" = no music at all
     volume: 0.9,                   // 0 (silent) to 1 (full)
     // At the big moment the room sings "happy birthday dear ..." and her name
     // lights up exactly on the name. These three numbers fit hbd.mp3 only.
@@ -133,8 +133,8 @@ keep your spirit up
 enjoy every single moment...
 that you experience today
 
-fill it with your most beautiful smile
-and make it the best memory..
+Tu ban jayegi CA is bar
+Cant wait to see you❤️..
 
 lastly...
 I'd like to wish you one more time

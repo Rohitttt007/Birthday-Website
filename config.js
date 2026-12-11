@@ -127,7 +127,7 @@ and
 this upcoming year 
 is the year
 we will be...
-Together forever❤️
+Together forever
 
 keep your spirit up
 enjoy every single moment...

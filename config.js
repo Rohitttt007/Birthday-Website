@@ -57,6 +57,16 @@ window.BDAY_CONFIG = {
      { src: "assets/images/5.jpeg", caption: "" },
      { src: "assets/images/6.jpeg", caption: "" },
      { src: "assets/images/7.jpeg", caption: "" },
+     { src: "assets/images/8.jpeg", caption: "" },
+     { src: "assets/images/9.jpeg", caption: "" },
+     { src: "assets/images/10.jpeg", caption: "" },
+     { src: "assets/images/11.jpeg", caption: "" },
+     { src: "assets/images/12.jpeg", caption: "" },
+     { src: "assets/images/13.jpeg", caption: "" },
+     { src: "assets/images/14.jpeg", caption: "" },
+     { src: "assets/images/15.jpeg", caption: "" },
+     { src: "assets/images/16.jpeg", caption: "" },
+     { src: "assets/images/17.jpeg", caption: "" },  
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */

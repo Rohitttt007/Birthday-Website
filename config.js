@@ -121,11 +121,11 @@ but...
 don't worry
 
 because...
-I am with you❤️
+I am with you
 
 and
-this upcoming year will be better
-and I hope
+this upcoming year 
+is the year
 we will be...
 Together forever❤️
 

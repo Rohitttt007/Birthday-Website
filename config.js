@@ -19,7 +19,7 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "My Love",        // her name, the way you'd write it in a sentence
+  name: "Aduuu",        // her name, the way you'd write it in a sentence
   nickname: "Aduu",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
@@ -32,7 +32,7 @@ window.BDAY_CONFIG = {
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-12",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
@@ -53,7 +53,10 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "assets/images/1.jpeg", caption: "" },
     { src: "assets/images/3.jpeg", caption: "" },
-    // { src: "assets/images/4.jpeg", caption: "" },
+    { src: "assets/images/4.jpeg", caption: "" },
+     { src: "assets/images/5.jpeg", caption: "" },
+     { src: "assets/images/6.jpeg", caption: "" },
+     { src: "assets/images/7.jpeg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -96,7 +99,7 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
+I'm glad we met
 thanks for the friendship we made
 thanks for everything
 
@@ -118,13 +121,13 @@ but...
 don't worry
 
 because...
-God has your back
+I am with you❤️
 
 and
-this year will be better
+this upcoming year will be better
 and I hope
-you'll find...
-happiness along the way
+we will be...
+Together forever❤️
 
 keep your spirit up
 enjoy every single moment...
@@ -135,7 +138,7 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday Mrs Khemlani ❤️
+a very happy birthday Mrs Aditi Rohit Khemlani ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
